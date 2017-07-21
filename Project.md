@@ -27,12 +27,14 @@ For general listeners, our platform will be a place that they can discover and l
 For critics, our platform is the best place they can prove they have good taste and insight. They can be popular and have lots of followers. Their professional music reviews will also be a very important reference for publishers and general users to discover future music stars.
 
 ## Potential APIs We May Use
-Spotify Web API:	https://www.programmableweb.com/api/spotify-web
+### Spotify Web API:	https://www.programmableweb.com/api/spotify-web
 Spotify Web API will be used for 3rd party online music search.
-Stretto:	https://github.com/benkaiser/stretto
-howler.js:	https://howlerjs.com/
+
+### Stretto:	https://github.com/benkaiser/stretto
+### howler.js:	https://howlerjs.com/
 Stretto and howler.js will be used for implementing our online music stream player.
-Venmo API:	https://developer.venmo.com/
+
+### Venmo API:	https://developer.venmo.com/
 Venmo API will be used for song copyright transaction.
 D3.js:	https://d3js.org/
 D3.js library will be used for statistic data visualization.
