@@ -40,21 +40,21 @@ D3.js:	https://d3js.org/
 D3.js library will be used for statistic data visualization.
 
 ## Potential Domain Objects
-Song
-Genre(special playlist)
-Playlist
-Copyright of song
-Comment
-Transaction
-Account
-Follower
-Potential Human Users
-Anonymous User
-Administrator
-General User(Listener)
-Musician
-Publisher
-Critic
+＊Song
+＊Genre(special playlist)
+＊Playlist
+＊Copyright of song
+＊Comment
+＊Transaction
+＊Account
+＊Follower
+＊Potential Human Users
+＊Anonymous User
+＊Administrator
+＊General User(Listener)
+＊Musician
+＊Publisher
+＊Critic
 
 ## Goals the User Could Accomplish
 Anonymous User: could explore music on website, could listen to music, could register to be a listener, musician, publisher or critic. 
