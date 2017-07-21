@@ -40,21 +40,21 @@ D3.js:	https://d3js.org/
 D3.js library will be used for statistic data visualization.
 
 ## Potential Domain Objects
-＊Song
-＊Genre(special playlist)
-＊Playlist
-＊Copyright of song
-＊Comment
-＊Transaction
-＊Account
-＊Follower
-＊Potential Human Users
-＊Anonymous User
-＊Administrator
-＊General User(Listener)
-＊Musician
-＊Publisher
-＊Critic
+* Song
+* Genre(special playlist)
+* Playlist
+* Copyright of song
+* Comment
+* Transaction
+* Account
+* Follower
+* Potential Human Users
+* Anonymous User
+* Administrator
+* General User(Listener)
+* Musician
+* Publisher
+* Critic
 
 ## Goals the User Could Accomplish
 Anonymous User: could explore music on website, could listen to music, could register to be a listener, musician, publisher or critic. 
@@ -87,15 +87,15 @@ Administrator could delete any kind of user`s account except administrator`s acc
 Administrator could check and cancel the transaction between musician and publisher.
 
 ## Relations between Human Users and Domain Objects
-Listener could listen to a song.
-Listener could create/edit/like/delete a playlist.
-Musician could upload/edit/delete a song.
-Musician could accept or reject a transaction.
-Publisher could launch a transaction.
-Critic could make a highlighted comment and rating.
-Administrator could edit/delete a song.
-Administrator could block/delete an account.
-Administrator could cancel a transaction.
+* Listener could listen to a song.
+* Listener could create/edit/like/delete a playlist.
+* Musician could upload/edit/delete a song.
+* Musician could accept or reject a transaction.
+* Publisher could launch a transaction.
+* Critic could make a highlighted comment and rating.
+* Administrator could edit/delete a song.
+* Administrator could block/delete an account.
+* Administrator could cancel a transaction.
 
 ## Relations among Domain Objects
 A song can be contained in a playlist.
