@@ -98,19 +98,19 @@ Administrator could check and cancel the transaction between musician and publis
 * Administrator could cancel a transaction.
 
 ## Relations among Domain Objects
-A song can be contained in a playlist.
-A song can be contained in a genre.
-A song could have many comments, ratings, and highlighted comments and ratings.
+* A song can be contained in a playlist.
+* A song can be contained in a genre.
+* A song could have many comments, ratings, and highlighted comments and ratings.
 
-A playlist can contain lots of songs.
-A playlist could have many comments, ratings, and highlighted comments and ratings.
-A genre can contain lots of songs, and playlist.
-A song has a copyright.
-A transaction can change the copyright of a song.
-A song can be in a Transaction.
+* A playlist can contain lots of songs.
+* A playlist could have many comments, ratings, and highlighted comments and ratings.
+* A genre can contain lots of songs, and playlist.
+* A song has a copyright.
+* A transaction can change the copyright of a song.
+* A song can be in a Transaction.
 
-An account can have lots of playlist.
+* An account can have lots of playlist.
 
-An account can have many followers, and follow many accounts.
+* An account can have many followers, and follow many accounts.
 
-A playlist can have many followers.
+* A playlist can have many followers.
