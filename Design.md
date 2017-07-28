@@ -5,7 +5,7 @@
 
 ## Description:
 ### Relations among Human Users
-* All non-anonymous users could follow listener, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
+* All non-anonymous users could follow other general users, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
 * General users can give comments and rates to musicians and critic.
 * General users can like a song or a playlist.
 * Critic can leave highlighted comments and rate to musician.
