@@ -1,6 +1,6 @@
 # Project DETAILED Instructions
 
-There is the video instruction page: [project video instruction]
+There is the video instruction page: [project video instruction](https://www.youtube.com/watch?v=-QMCZLF8p3c&feature=youtu.be)
 
 ## User Role and user to user relations:
 
