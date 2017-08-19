@@ -2,25 +2,27 @@
 
 ## User Role and user to user relations:
 
-alice/alice: is a general user, who can follow and unfollow other musicians and critics on the followee's detail page, and is able to see following users on the home page.
+alice/alice: is a general user, who can follow and unfollow other musicians and critics on the followee's detail page.
 
-bob/bob: is a musician, who can follow and unfollow other musicians and be followed by general users, critics, and publishers on the followee's detail page, and is able to see followers on the home page.
+bob/bob: is a musician, who can be followed and unfollowed by general users, critics, and publishers on the followee's detail page, and is able to see followers on the home page .
 
-charlie/charlie: is a critic, who can follow and unfollow other musicians and critics and be followed by general users and critics on the followee's detail page, and is able to see following users and followers on the homepage.
+charlie/charlie: is a critic, who can 1. follow and unfollow other musicians and critics and be followed by general users and critics on the followee's detail page, .
 
-dan/dan: is a publisher, who can follow and unfollow other musicians on the followee's detail page, and is able to see following musicians on the homepage.
+dan/dan: is a publisher, who can 1.follow and unfollow other musicians and critics on the followee's detail page, and is able to see following musicians on the homepage 2. find songs and reviews by exploring 3.offer/delete a price for the song they want to buy 4. use search bar to see other songs from api and save them local.
+
+admin/admin: is a admin, who can see all users and reviews and update of delete them.
 
 User can see visit a musician or critic's detail page by clicking the name of the corresponding musician or critic on the explore page. The explore page can be entered by hitting the bottom right button on the homepage.
 
 ## User to domain object relations
 
-A general user can create and modify playlists on his homepage.
+A general user who can 1. find songs and reviews for songs by clicking "Explore",2.create their own playlists and add song from explore to playlists.
 
-A musician can upload and modify songs, accept or reject transactions on his home page by switch the left panel to different modes.
+A musician can upload and modify songs, accept or reject transactions on his home page by switch the left panel to different modes, see other songs and reviews by using "Explore".
 
-A critic can write reviews on a song's detail page and modify reviews on his home page.
+A critic can 1. write reviews on a song's detail page and modify reviews on his home page 2.explore songs and reviews 3.create own playlists and add songs to them.
 
-A publisher can offer transactions on a song's detail page and cancel transactions on his homepage.
+A publisher can 1.offer transactions on a song's detail page and cancel transactions on his homepage  2. find songs and reviews by exploring 3. use search bar to see other songs from api and save them local.
 
 ## Domain object to domain object relations
 
@@ -37,4 +39,4 @@ A publisher can click the "search" button on the left menu. In this page, the pu
 
 ## Interaction with third party API contents
 
-A publisher can click on the song's name to see detailed information about the song and can click the download button on the left of the name of the song to add the song to our local database. All user can see the added songs on the explore page.
+A publisher can click on the song's name to see detailed information about the song through search bar and can click the download button on the left of the name of the song to add the song to our local database. All user can see the added songs on the explore page.
