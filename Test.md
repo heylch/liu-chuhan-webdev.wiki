@@ -1,5 +1,7 @@
 # Project DETAILED Instructions
 
+There is the video instruction page: [project video instruction]
+
 ## User Role and user to user relations:
 
 alice/alice: is a general user, who can follow and unfollow other musicians and critics on the followee's detail page.
